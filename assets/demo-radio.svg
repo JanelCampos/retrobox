@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680">
+  <rect width="640" height="680" fill="#e7dcc8"/>
+  <circle cx="320" cy="316" r="224" fill="#d6c5a5"/>
+  <path d="M86 523h470" stroke="#a98d65" stroke-width="3" stroke-dasharray="4 12"/>
+  <g transform="rotate(-5 320 342)">
+    <rect x="153" y="183" width="334" height="327" rx="33" fill="#8a493b"/>
+    <rect x="174" y="204" width="292" height="285" rx="23" fill="#a8614c"/>
+    <rect x="205" y="232" width="230" height="69" rx="7" fill="#d8c49b"/>
+    <path d="M223 274h194" stroke="#786850" stroke-width="4" stroke-dasharray="3 11"/>
+    <circle cx="248" cy="266" r="9" fill="#a85040"/>
+    <circle cx="258" cy="371" r="66" fill="#d2b988"/>
+    <circle cx="258" cy="371" r="48" fill="none" stroke="#897657" stroke-width="5"/>
+    <circle cx="258" cy="371" r="30" fill="none" stroke="#897657" stroke-width="5"/>
+    <circle cx="389" cy="352" r="17" fill="#dac69e"/>
+    <circle cx="389" cy="401" r="17" fill="#dac69e"/>
+    <path d="M370 238v-36q0-30 30-45" fill="none" stroke="#514b40" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="320" y="574" fill="#66563c" font-family="Georgia,serif" font-size="21" letter-spacing="5" text-anchor="middle">VOCES DE OTRA ÉPOCA</text>
+</svg>

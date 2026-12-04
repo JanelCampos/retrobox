@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680">
+  <rect width="640" height="680" fill="#e8ddca"/>
+  <circle cx="320" cy="310" r="225" fill="#d8c8aa"/>
+  <path d="M88 516h464" stroke="#aa8f68" stroke-width="3" stroke-dasharray="4 12"/>
+  <g transform="rotate(5 320 344)">
+    <path d="M175 255h87l30-54h96l31 54h52a24 24 0 0124 24v184a25 25 0 01-25 25H175a25 25 0 01-25-25V280a25 25 0 0125-25z" fill="#78624b"/>
+    <path d="M177 271h344v187H177z" fill="#b9a17c"/>
+    <rect x="222" y="291" width="64" height="24" rx="7" fill="#51483e"/>
+    <circle cx="359" cy="365" r="86" fill="#544e42"/>
+    <circle cx="359" cy="365" r="65" fill="#b9aa89"/>
+    <circle cx="359" cy="365" r="48" fill="#64766d"/>
+    <circle cx="359" cy="365" r="29" fill="#273c3e"/>
+    <circle cx="347" cy="351" r="10" fill="#dbe2cf"/>
+    <circle cx="473" cy="301" r="10" fill="#cb795c"/>
+    <rect x="203" y="230" width="45" height="21" rx="5" fill="#544e42"/>
+  </g>
+  <text x="320" y="586" fill="#66563c" font-family="Georgia,serif" font-size="21" letter-spacing="5" text-anchor="middle">RECUERDOS EN PELÍCULA</text>
+</svg>

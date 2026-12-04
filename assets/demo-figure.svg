@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680">
+  <rect width="640" height="680" fill="#e7ddca"/>
+  <circle cx="320" cy="315" r="220" fill="#d3c4a8"/>
+  <path d="M90 522h460" stroke="#a98d65" stroke-width="3" stroke-dasharray="4 12"/>
+  <path d="M190 185h260v332H190z" rx="12" fill="#b29a73"/>
+  <rect x="205" y="199" width="230" height="306" rx="8" fill="#efe6d5"/>
+  <circle cx="320" cy="279" r="53" fill="#cb9470"/>
+  <path d="M273 273q47-81 94 0v-21q-47-67-94 0z" fill="#504841"/>
+  <path d="M286 278h12m37 0h12" stroke="#413c36" stroke-width="7" stroke-linecap="round"/>
+  <path d="M304 300q16 13 32 0" fill="none" stroke="#8e5246" stroke-width="4" stroke-linecap="round"/>
+  <path d="M252 393q68-78 136 0l17 96H235z" fill="#758373"/>
+  <path d="M254 388l-56 49m187-49 56 49M276 472l-16 46m104-46 16 46" fill="none" stroke="#cb9470" stroke-width="24" stroke-linecap="round"/>
+  <path d="M251 385h138" stroke="#d3aa5e" stroke-width="9"/>
+  <text x="320" y="575" fill="#66563c" font-family="Georgia,serif" font-size="21" letter-spacing="5" text-anchor="middle">PIEZAS PARA COLECCIONAR</text>
+</svg>

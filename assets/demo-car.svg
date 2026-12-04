@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680">
+  <rect width="640" height="680" fill="#e9ddc9"/>
+  <circle cx="320" cy="308" r="220" fill="#d6c29e"/>
+  <path d="M83 484h474" stroke="#a98d65" stroke-width="3" stroke-dasharray="4 12"/>
+  <path d="M140 421l34-92q13-34 51-38l60-65q20-22 52-22h77q27 0 45 21l61 71q35 8 48 38l23 72v37H140z" fill="#a8493e"/>
+  <path d="M247 297l55-59q10-11 27-11h79q14 0 26 13l49 57z" fill="#d3d5c7"/>
+  <path d="M335 231v66" stroke="#8f4038" stroke-width="8"/>
+  <path d="M184 337h384l19 61H161z" fill="#873b34"/>
+  <path d="M161 390h424v26H161z" fill="#d6b46f"/>
+  <circle cx="221" cy="427" r="45" fill="#3c3934"/>
+  <circle cx="221" cy="427" r="22" fill="#c5b899"/>
+  <circle cx="508" cy="427" r="45" fill="#3c3934"/>
+  <circle cx="508" cy="427" r="22" fill="#c5b899"/>
+  <circle cx="560" cy="363" r="8" fill="#f3d28b"/>
+  <text x="320" y="557" fill="#66563c" font-family="Georgia,serif" font-size="21" letter-spacing="5" text-anchor="middle">CLÁSICOS EN MINIATURA</text>
+</svg>

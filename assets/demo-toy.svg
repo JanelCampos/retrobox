@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680">
+  <rect width="640" height="680" fill="#e8ddc9"/>
+  <circle cx="320" cy="315" r="220" fill="#d5c3a2"/>
+  <path d="M85 519h470" stroke="#a98d65" stroke-width="3" stroke-dasharray="4 12"/>
+  <circle cx="320" cy="283" r="105" fill="#98734d"/>
+  <circle cx="245" cy="208" r="46" fill="#98734d"/>
+  <circle cx="395" cy="208" r="46" fill="#98734d"/>
+  <circle cx="245" cy="210" r="23" fill="#d9b48b"/>
+  <circle cx="395" cy="210" r="23" fill="#d9b48b"/>
+  <ellipse cx="320" cy="446" rx="139" ry="113" fill="#98734d"/>
+  <ellipse cx="320" cy="316" rx="62" ry="50" fill="#d9b48b"/>
+  <circle cx="287" cy="270" r="9" fill="#3e3730"/>
+  <circle cx="353" cy="270" r="9" fill="#3e3730"/>
+  <ellipse cx="320" cy="302" rx="12" ry="9" fill="#60483b"/>
+  <path d="M320 310v17m-17 0q17 19 34 0" fill="none" stroke="#60483b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M269 402q51 43 102 0" fill="none" stroke="#a64b3d" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="242" cy="486" r="32" fill="#98734d"/>
+  <circle cx="398" cy="486" r="32" fill="#98734d"/>
+  <text x="320" y="584" fill="#66563c" font-family="Georgia,serif" font-size="21" letter-spacing="5" text-anchor="middle">JUGUETES CON HISTORIA</text>
+</svg>

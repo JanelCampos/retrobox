@@ -1,0 +1,6 @@
+Options -Indexes
+DirectoryIndex index.php
+php_value upload_max_filesize 5M
+php_value post_max_size 22M
+php_value max_file_uploads 4
+php_value max_input_time 120
